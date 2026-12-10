@@ -1,0 +1,43 @@
+1.npm understanding
+2.installing and uninstalling anything basics and advanced
+3.understanding node_mdoules
+4.dependencies =>packages and packages ki dependencies
+5.devdependencies => dependencies which are used in development but not used after uploading the site 
+6.scripts - understanding default scripts PATH and custom scripts
+
+------------------------------------------------------
+npm----
+npm initially called node pakage manager later name is changed because later package of other language is also filled it.react , angular package of everything is available here
+
+nodejs core me jo instaled aata hnn usse module kehte hnn and jisse hum npm se download krte hnn usse package kehte hnn
+
+ex=> we want to make a app for those who are blind so for such app we need to use text to speech.so we will use google text to speech package for it.
+
+----------------------------------------------------------
+
+installing in npm
+
+npm i packagename in terminal 
+whenever we install something it becomes dependencies 
+
+uninstalling a package 
+npm uninstall packagename 
+
+installing a particular version can be done using @version name
+npm install package@version 
+
+
+whenever we install a package nodemodule folder is created.
+
+dev dependency creating ->
+npm install name --save-dev 
+-------------------------------------------
+
+aap koi script chaalte ho and uss script me likhte ho 
+ npm start
+ npm run dev
+ npm run concurrent 
+
+
+there are 2 types of scripts 1.start and 2.test 
+
