@@ -4,6 +4,17 @@ fs functions we should know =>
 3.copyfile
 4.rename
 5.unlink
-(wucar)
+(wucar)+rmdir 
+W -> write file
+U -> unlink file (delete it)
+C -> copy file 
+A -> append file 
+R -> rename file 
 
 callback means function in js
+
+rmdir is another function used to remove folder/directory.
+but by default it removes only empty folders
+
+
+//readfile used to read files

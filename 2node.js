@@ -33,9 +33,13 @@ const { fileURLToPath } = require('url');
 
 
 // unlink --> deleting the file 
-fs.unlink("hello.txt" , function(err){
-    if(err)console.log(err);
-    else console.log("done");
-})
+// fs.unlink("hello.txt" , function(err){
+//     if(err)console.log(err);
+//     else console.log("done");
+// })
 
 // rmdir => remove folders
+fs.rm("./copy" ,{recursive: true} ,function(err){
+    if(err)console.log(err);
+    else console.log("removed");
+})

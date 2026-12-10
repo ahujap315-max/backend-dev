@@ -1,0 +1,10 @@
+protocol => rules
+to do anything on the internet there are rules by internet makers 
+and it is very important to follow these rules and these are already installed in our os
+
+learn about http + https
+
+in our os the rules are already instlled. like networking related rules
+http => is a protocol(rule)
+http => protocol jisko follow kre bina we cant send anthing on the internet nor we can receive anything
+to use http protocol we have a package http
