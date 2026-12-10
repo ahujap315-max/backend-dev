@@ -1,0 +1,20 @@
+express.js framework
+mern stack=> mongo db , express js , react js , nodejs
+
+
+setting up a basic express application.
+routing
+middleware
+request and response handling
+error handling
+
+
+----------------------------------------------------
+intro=>
+express is a npm package
+it is a framework
+framework-> flow btata hnn.(it gives us a flow but what we do in individual wo same rhta hnn)
+
+express , angular => framework
+react => gives us tools
+

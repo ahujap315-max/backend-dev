@@ -40,4 +40,21 @@ aap koi script chaalte ho and uss script me likhte ho
 
 
 there are 2 types of scripts 1.start and 2.test 
+start 
+test 
+run
+
+
+in terminal =>
+ npm test
+ npm start
+ npm run chacha
+
+ chalk script in npm
+
+ scripts =>default -> start and test
+            custom -> eg can be used when creating 2 servers simul one for reactjs and other with nodejs
+
+            
+
 
