@@ -1,0 +1,15 @@
+to upload the content from codespace to github use 3 basic steps
+1. git add .
+2. git commit -m "message"
+3. git push
+
+to upload initil code from vs code to github
+1. first create a github repo 
+2.in vs code use->
+2.0. add a .gitignore on folder
+2.1. git init
+2.2. git add .
+2.3. git commit -m "message"
+2.4. git branch -M main 
+2.5. git remote add origin (address of repo from github)
+2.4. git push -u origin main
