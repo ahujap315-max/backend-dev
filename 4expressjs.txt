@@ -21,3 +21,13 @@ framework-> flow btata hnn.(it gives us a flow but what we do in individual wo s
 express , angular => framework
 react => gives us tools
 
+------------------------------------------------------
+
+flow->
+calling the express
+middleware ->app.use()
+routes ->app.get()
+error handling
+app.listen(3000, function(){
+    console.log("ahuja ji");
+});

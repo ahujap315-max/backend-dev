@@ -1,0 +1,25 @@
+we can create routes using expressjs
+anyhting which is url sort of is routes
+
+eg-> facebook.com/
+shreyians.com/profile here /profile is route
+part of url except domain
+
+we can show route using app.get()
+where const app = express();
+
+app.get(route , requestHandler) //requesthandler is a middleware and always a function
+ex->
+app.get("/" , function(req , res){
+    res.send("champion mera anuj");
+})
+
+app.get("/profile" , function(req,res){
+    res.send("champion mera coach");
+})
+
+
+
+npm install nodemon -g
+nodemon script.js
+npx nodemon script.js

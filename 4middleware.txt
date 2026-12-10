@@ -1,0 +1,18 @@
+request pehle middleware par jaati hnn and then routes par jaati hnn
+suppose we want ki request routes par jaane se pehle kuch aur bhi perform ho then we middleware me hota hnn
+jab bhi server request accept karta hnn wha se route ke beech pahuchne tak agar aap us request ko beech me rokte ho and kuchh perform ho , to ye element middleware kehlaata hnn
+
+
+request aai-> middleware par gyi -> usne kuch kiya -> route handler par gyi
+
+beech wala element is middleware
+uses -> 
+1.to figure out the user and attach the user details from the request before giving it to route(we dont have the user details initially we get it through middleware)
+
+-------------------------------
+
+middleware ko lgane ke 2 methods hnn
+
+------------------------------------
+frontend -> backend -> frontend 
+
