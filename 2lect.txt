@@ -1,0 +1,36 @@
+node.js basics
+intro to node.js
+install node.js and npm(to install packages)
+working with modules
+
+nodejs core modules -->
+file system operations
+understanding http modules
+
+npm=> it is used to install packages or other people code.other people can download and use it for their use.
+in npm people use others code.
+----------------------------------------------------------
+nodejs basics-->>
+
+nodejs is not a language , tech , framework , library
+there is a javascript runtime environment
+
+story time->
+javascript se backend nii bnn skta tha(past days)
+bcoz js ke pass wo functions nii hnn jinse backend bnta hnn
+then ryan dahl thought js se backend bnna chahiye
+google chrome ka v8 engine ka code open source hnn and ryan dahl uss codebase ko thoda change kar rha tha
+then he thought we want to code in js bcoz chrome v8 engine is written in c++
+
+hum js ka code likhenge jo ki wrapper layer of js receive kregi and wo code v8 engine ke c++ module ke sath ek server create krega
+
+conclusion-->javascript cant create backend so we use v8 engine ko create server from javascript.we write code in js taken by js layer and modify it so that v8 engine can create server using it
+
+v8 engine + js wrapper => nodejs
+
+nodejs is a javascript runtime environment.nodejs can create backend only till it is running. jab tak node chal rha hoga till then js se server create kar skte hnn
+
+conclusion => nodejs is a js runtime environment
+
+--------------------------------------------------------
+

@@ -1,0 +1,16 @@
+npm init -> package.json ->lekha jokha of the project
+
+file system 
+http 
+these 2 are the most basic modules
+
+
+cjs and esm
+cjs => common js =>uses require() and module.exports
+esm => echmascript module => uses import and export 
+currently we will prefer cjs
+
+there are 2types of api =>
+1.promise based api(we will not use it)
+2.callback and sync APIs
+just copy from nodejs doc and call the api.

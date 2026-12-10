@@ -1,0 +1,7 @@
+await ko use krne ke liye kya chahiye --> async function is required => this statement is wrong 
+
+synchronous -->line by line chale code
+async --> jo bhi code async nature ka ho usse side stack mein bhej do and agle code ko chalao jo bhi sync nature ka ho , jab bhi sara sync code chal jae , tab check kro ki async code complete hua ki nii and agar wo complete hua toh usse main stack me lao and chala doo..
+
+there are 2stacks --> side stacks and main stacks
+side stack behind the scene process krta hnn 

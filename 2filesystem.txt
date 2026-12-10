@@ -1,0 +1,9 @@
+fs functions we should know =>
+1.writefile
+2.appendfile
+3.copyfile
+4.rename
+5.unlink
+(wucar)
+
+callback means function in js

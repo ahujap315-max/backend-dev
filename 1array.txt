@@ -1,0 +1,59 @@
+lect 1
+fundamentals of javscript
+arrays and objects
+function return
+async js coding
+
+arrays-->
+in js it can hold different data types and functions also
+in js arrays we can put values of any type
+
+
+es5 es6
+
+array properties
+for each ->iterate every element
+map -> runs on array and returns a new array after some operation on old array
+filter ->same as if condition.returns a new array whose size can be same or small than the prevous array 
+find
+indexOf -- returns the first index of the number or -1.
+
+
+foreach-->
+var arr = [1,2,34,35 , "hello"];
+arr.forEach(function(val){
+    console.log(val + "paras");
+});
+
+
+map-->
+var arr2 = arr.map(function(val){
+    return val+5;
+})
+
+shorter representation of function ->(es6)
+console.log(arr.map((val) =>{
+    return 55;
+}));
+
+
+
+filter ->
+arr.filter(function(val){
+    if(val>3){
+        return true;
+    } 
+    else return false;
+})//if val returns true then it will be added to new array
+
+
+find-->
+var res = arr.find(function(val){
+    if(val == 2) return val;
+}); returns the first element found or undefined 
+
+
+indexOf ->
+var ww = arr.indexOf(3);
+
+

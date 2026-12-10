@@ -1,0 +1,31 @@
+objects 
+different exmaples of objects ->
+{} -> blank objects
+
+{
+    name : "paras";
+}
+
+{
+    naje : "paeas",
+    age : 12
+}
+
+{
+    kuchbhikitnabhi : kuchbhikitnabhi
+}
+
+{
+    anything : value(valid value)
+}
+
+objects are key value pairs
+
+obj = {
+    name :
+    age :
+};
+
+to access individual elements -->
+obj.name 
+obj["name"]
