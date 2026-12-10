@@ -12,6 +12,9 @@ error handling
 ----------------------------------------------------
 intro=>
 express is a npm package
+express js manages evrything from receiving the request and giving the response.
+server ko request bheji and response ko receive krne tak express js manages it.
+
 it is a framework
 framework-> flow btata hnn.(it gives us a flow but what we do in individual wo same rhta hnn)
 
