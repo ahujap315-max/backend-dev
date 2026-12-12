@@ -2,6 +2,7 @@ form handling and working with the forms
 
 handle backend process of forms and making sure the data coming from any frontend library ,framework , templating engines, we still handle it at the backend.
 
+
 we need to install cookie-parser
 npm install cookie-parser
 
@@ -9,3 +10,12 @@ npm install cookie-parser
 session
 cookie
 
+hum log kuch bhi data frontend browser par rakh skte hnn 
+and whenever we request backend then saved data automatically backend par chala jaega
+
+cookie =>used to remain login
+
+cookie means the data saved on frontend
+session means jab tak logout nii hue tab tak ko session kehte hnn
+
+when logout session ends session ends
